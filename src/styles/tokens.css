@@ -30,16 +30,17 @@
   --content-narrow: 820px;
 }
 
+/* Ahngbeom/tempo-theme tokens.json ember (2e09c26). Change colors there and copy them here. */
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --bg: #101622;
-  --bg-accent: #1b2840;
-  --surface: #171f2d;
-  --surface-soft: #1c273a;
-  --text: #e7eefb;
-  --text-muted: #a3b2cb;
-  --line: #2b3a56;
-  --brand: #7aa9ff;
-  --brand-soft: #24385f;
-  --shadow: 0 14px 30px rgba(0, 0, 0, 0.4);
+  --bg: #0f0c09;
+  --bg-accent: #241d16;
+  --surface: #1a1510;
+  --surface-soft: #241d16;
+  --text: #efe3cf;
+  --text-muted: #a8977f;
+  --line: #3a3026;
+  --brand: #d79a45;
+  --brand-soft: color-mix(in srgb, #d79a45 18%, #1a1510);
+  --shadow: 0 14px 30px rgba(0, 0, 0, 0.5);
 }

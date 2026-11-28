@@ -39,8 +39,9 @@
   background: color-mix(in srgb, var(--surface-soft) 84%, #000 16%);
 }
 
+/* Shiki writes background-color inline on every highlighted <pre>; only !important beats it. */
 :root[data-theme='dark'] .article-content pre {
-  background: #0e1522;
+  background: #0f0c09 !important;
 }
 
 .article-content blockquote {
